@@ -1,4 +1,4 @@
-# Deteccion de tecla ESC global
+# Detección de tecla ESC global
 $code = @'
 [DllImport("user32.dll")]
 public static extern short GetAsyncKeyState(int vKey);
